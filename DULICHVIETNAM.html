@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>🌏 Du lịch Việt Nam | Hành trình khám phá vẻ đẹp đất nước</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+    font-family:"Segoe UI", Arial, sans-serif;
+}
+
+body{
+    background:#f4f7fb;
+    color:#333;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeZoom{
+    from{opacity:0; transform:scale(0.9);}
+    to{opacity:1; transform:scale(1);}
+}
+
+@keyframes slideUp{
+    from{opacity:0; transform:translateY(40px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+/* ===== BANNER ===== */
+.banner{
+    height:360px;
+    background:linear-gradient(rgba(0,0,0,0.45),rgba(0,0,0,0.45)),
+    url("https://www.vietnambooking.com/wp-content/uploads/2023/04/tuyen-diem-du-lich-viet-nam-4.jpg") center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.banner-content{
+    text-align:center;
+    color:white;
+    background:rgba(0,0,0,0.45);
+    padding:30px 50px;
+    border-radius:25px;
+    animation:fadeZoom 1.3s ease forwards;
+}
+
+.banner-content h1{
+    font-size:48px;
+    letter-spacing:3px;
+}
+
+.banner-content p{
+    font-size:18px;
+    font-style:italic;
+}
+
+/* ===== MENU ===== */
+.menu{
+    background:#004d66;
+    text-align:center;
+    padding:12px;
+}
+
+.menu a{
+    color:white;
+    margin:0 12px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* ===== GIÁ TRỊ ===== */
+.values{
+    display:flex;
+    gap:30px;
+    padding:60px 10%;
+    background:white;
+}
+
+.value{
+    flex:1;
+    text-align:center;
+    padding:30px;
+    border-radius:20px;
+    background:#f9fbff;
+    box-shadow:0 8px 20px rgba(0,0,0,0.08);
+    animation:slideUp 1s ease forwards;
+}
+
+.value h3{
+    color:#1e90ff;
+    font-size:22px;
+    margin-bottom:10px;
+}
+
+/* ===== DANH MỤC ===== */
+.container{
+    width:90%;
+    margin:40px auto;
+}
+
+.places{
+    display:flex;
+    flex-wrap:wrap;
+    gap:20px;
+    justify-content:center;
+}
+
+.card{
+    width:220px;
+    height:150px;
+    color:white;
+    text-decoration:none;
+    display:flex;
+    align-items:flex-end;
+    justify-content:center;
+    border-radius:12px;
+    background-size:cover;
+    background-position:center;
+}
+
+.card span{
+    background:rgba(0,0,0,0.6);
+    padding:6px 12px;
+    border-radius:6px;
+}
+
+/* ===== TEAM ===== */
+.team{
+    padding:70px 8%;
+    background:white;
+    text-align:center;
+}
+
+.team-title{
+    font-size:36px;
+    color:#1e90ff;
+    margin-bottom:40px;
+}
+
+.members{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.member{
+    background:#f9fbff;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.1);
+}
+
+/* ===== FOOTER ===== */
+.footer{
+    background:linear-gradient(135deg,#1e90ff,#0066cc);
+    color:white;
+    text-align:center;
+    padding:25px;
+    line-height:1.6;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+    .values{
+        flex-direction:column;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- BANNER -->
+<div class="banner">
+    <div class="banner-content">
+        <h1>Du lịch Việt Nam</h1>
+        <p>Hành trình khám phá vẻ đẹp thiên nhiên & văn hóa</p>
+    </div>
+</div>
+
+<!-- MENU -->
+<div class="menu">
+    <a href="index.html">Trang chủ</a>
+    <a href="HaNoi.html">Hà Nội</a>
+    <a href="Hue.html">Huế</a>
+	<a href="ThanhHoa.html"></a>
+    <a href="DaNang.html">Đà Nẵng</a>
+    <a href="HaGiang.html">Hà Giang</a>
+    <a href="HaLong.html">Hạ Long</a>
+    <a href="HaiPhong.html">Hải Phòng</a>
+    <a href="NinhBinh.html">Ninh Bình</a>
+    <a href="CaoBang.html">Cao Bằng</a>
+	<a href="TPHCM.html">Thành Phố Hồ Chí Minh</a>
+</div>
+
+<!-- GIÁ TRỊ -->
+<div class="values">
+    <div class="value">
+        <h3>Năng động</h3>
+        <p>Nhịp sống sôi nổi khắp mọi miền</p>
+    </div>
+    <div class="value">
+        <h3>Đam mê</h3>
+        <p>Say mê khám phá thiên nhiên</p>
+    </div>
+    <div class="value">
+        <h3>Tỏa sáng</h3>
+        <p>Vẻ đẹp Việt Nam vươn xa</p>
+    </div>
+</div>
+
+<!-- ĐIỂM ĐẾN -->
+<div class="container">
+    <h2 style="text-align:center;margin-bottom:20px;">Điểm đến nổi bật</h2>
+    <div class="places">
+        <a class="card" style="background-image:url('https://static.vinwonders.com/production/gioi-thieu-ve-ha-noi-banner.jpg');"><span>Hà Nội</span></a>
+        <a class="card" style="background-image:url('https://camnangdidulich.com/data/news/default/du-lich-ha-giang-co-gi-thu-vi-top-7-diem-den-hap-dan-tai-ha-giang.jpg');"><span>Hà Giang</span></a>
+        <a class="card" style="background-image:url('https://dulichviet.com.vn/images/bandidau/du-lich-da-nang.jpg');"><span>Đà Nẵng</span></a>
+        <a class="card" style="background-image:url('https://th.bing.com/th/id/OIP.hBAUygkJic90qEn7xSazbwHaE7');"><span>Quảng Ninh</span></a>
+    </div>
+</div>
+
+<!-- TEAM -->
+<div class="team">
+    <h2 class="team-title">🌟 Nhóm thực hiện</h2>
+    <div class="members">
+        <div class="member">Phan Thị Thanh Hà</div>
+        <div class="member">Ong Thu Hương</div>
+        <div class="member">Phạm Gia Long</div>
+        <div class="member">Phạm Quang Hà</div>
+        <div class="member">Trần Hồng Hạnh</div>
+        <div class="member">Lê Thanh Hiền</div>
+        <div class="member">Dương Hà Linh</div>
+        <div class="member">Trần Đức Hùng</div>
+        <div class="member">Nguyễn Phương Linh</div>
+        <div class="member">Phùng Thị Mỹ Lệ</div>
+        <div class="member">Triệu Khánh Ly</div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+    Nhóm thực hiện: <b>Nhóm 2</b> — Lớp: <b>12C7</b><br>
+    Website Du lịch Việt Nam – Trường THPT Sơn Dương<br>
+    ĐC: Thôn Tân Thịnh, xã Sơn Dương, tỉnh Tuyên Quang
+</div>
+
+</body>
+</html>
